@@ -100,7 +100,7 @@ button{font:inherit;color:inherit}
 </style>
 <div class="bg" aria-hidden="true"></div>
 <header class="top">
- <span class="mk" aria-hidden="true"><span data-t="m1">A</span><i data-t="m2">&amp;</i><span data-t="m3">U</span></span>
+ <span class="mk" aria-hidden="true"><span data-t="m1">W</span><i data-t="m2">&amp;</i><span data-t="m3">TBD</span></span>
  <div class="tctl">
   <div class="seg" role="group" aria-label="Language / زبان"><button type="button" data-l="en" aria-pressed="true" lang="en">EN</button><button type="button" data-l="ur" aria-pressed="false" lang="ur">اردو</button></div>
   <button class="mus" id="mus" type="button" hidden aria-label="Play music"><span class="bars"><i></i><i></i><i></i><i></i></span><svg class="note" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5.5l11-2v11a2.5 2.5 0 1 1-2-2.45V7.1l-7 1.3z"/></svg></button>
@@ -141,7 +141,7 @@ button{font:inherit;color:inherit}
 .seal::after{animation-delay:2.1s}
 @keyframes ring{0%{transform:scale(.9);opacity:0}25%{opacity:.9}100%{transform:scale(1.5);opacity:0}}
 .busy .seal::before,.busy .seal::after,.sealhide .seal::before,.sealhide .seal::after{display:none}
-.smono{font:italic 500 31px 'Cormorant Garamond',Georgia,serif}
+.smono{font:italic 500 19px 'Cormorant Garamond',Georgia,serif}
 :root[lang=ur] .smono{font:700 19px 'Noto Nastaliq Urdu',serif}
 .sprig{position:absolute;z-index:5;left:calc(50% - var(--EW)*.33);top:calc(56% - var(--EW)*.12);width:calc(var(--EW)*.24);pointer-events:none;filter:drop-shadow(0 4px 5px rgba(0,0,0,.4))}
 .ohint{position:absolute;left:0;right:0;top:calc(var(--ET) + var(--EH) + 14px);margin:0;text-align:center;font:italic 500 19px/1.4 var(--fd);color:var(--gold-l);transition:opacity .4s}
@@ -167,7 +167,7 @@ button{font:inherit;color:inherit}
     <svg class="plines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100L50 58L100 100" fill="none" stroke="#e6c983" stroke-opacity=".55" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M0 0L50 34L100 0" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
     <div class="fsh" id="fsh"><i></i></div>
     <svg class="sprig" id="sprig" viewBox="0 0 80 60" aria-hidden="true"><path d="M8 52C26 44 40 34 70 10" stroke="#94702f" stroke-width="1.6" fill="none"/><use href="#leaf" x="20" y="38" width="16" height="12" transform="rotate(-60 28 44)"/><use href="#leaf" x="40" y="30" width="16" height="12" transform="rotate(20 48 36)"/><use href="#leaf" x="54" y="12" width="14" height="10" transform="rotate(-70 61 17)"/><use href="#rose" x="22" y="22" width="26" height="26"/><use href="#rose" x="46" y="6" width="20" height="20"/><circle cx="70" cy="9" r="3" fill="#8f2c42"/></svg>
-    <button class="seal" id="seal" type="button" aria-label="Open the invitation"><i class="ssh"></i><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#sealS"/><g class="smono" text-anchor="middle" dominant-baseline="central"><text x="59.4" y="59.4" fill="#7a5e38" fill-opacity=".55" data-t="seal">A&amp;U</text><text x="60.7" y="60.7" fill="#fffdf6" fill-opacity=".9" data-t="seal">A&amp;U</text><text x="60" y="60" fill="#d9c6a0" data-t="seal">A&amp;U</text></g></svg></button>
+    <button class="seal" id="seal" type="button" aria-label="Open the invitation"><i class="ssh"></i><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#sealS"/><g class="smono" text-anchor="middle" dominant-baseline="central"><text x="59.4" y="59.4" fill="#7a5e38" fill-opacity=".55" data-t="seal">W&amp;TBD</text><text x="60.7" y="60.7" fill="#fffdf6" fill-opacity=".9" data-t="seal">W&amp;TBD</text><text x="60" y="60" fill="#d9c6a0" data-t="seal">W&amp;TBD</text></g></svg></button>
    </div>
   </div>
  </div>
@@ -195,7 +195,7 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
 .scrip{margin:4px 0 0;font:italic 500 clamp(30px,calc(var(--SW)*.11),40px)/1.15 var(--fd);color:var(--wine)}
 :root[lang=ur] .scrip{font:700 clamp(21px,calc(var(--SW)*.075),27px)/2.1 var(--fu)}
 .obtn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 22px;border:1px solid rgba(90,20,36,.55);outline:1px solid rgba(90,20,36,.25);outline-offset:3px;background:transparent;color:var(--wine);font:600 10.5px/1 var(--fb);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .3s,color .3s,border-color .3s}
-/* on hover or tap the buttons take the same wine fill as the highlighted 25th */
+/* on hover or tap the buttons take the same wine fill as the highlighted dates */
 .obtn:hover,.obtn:active,.obtn:focus-visible{background:radial-gradient(circle at 40% 35%,#9a3149,#5a1424);border-color:#5a1424;color:var(--gold-l)}
 @media (hover:none){.obtn:hover:not(:active){background:transparent;border-color:rgba(90,20,36,.55);color:var(--wine)}}
 :root[lang=ur] .obtn{font:400 13px/1 var(--fu);letter-spacing:0;padding-bottom:6px}
@@ -258,11 +258,11 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
    <p class="bism gp rv">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيْمِ</p>
    <p class="lab rv" data-t="p1k">Together with their families</p>
    <p class="lead rv" data-t="lead"></p>
-   <h1 class="nm rv" data-t="groom">Muhammad Aqib Bajwa</h1>
-   <p class="par rv" data-t="gPar">Son of Mr. &amp; Mrs. Zulfiqar Ahmad Bajwa</p>
+   <h1 class="nm rv" data-t="groom">Muhammad Waqas</h1>
+   <p class="par rv" data-t="gPar">Son of Mr. &amp; Mrs. Muhammad Tariq</p>
    <p class="and rv" data-t="amp">and</p>
-   <h2 class="nm rv" data-t="bride">Urooj Fatima</h2>
-   <p class="par rv" data-t="bPar">Daughter of Mr. &amp; Mrs. Muhammad Munir</p>
+   <h2 class="nm rv" data-t="bride">TBD</h2>
+   <p class="par rv" data-t="bPar">Daughter of Mr. &amp; Mrs. TBD</p>
    <p class="inv rv" data-t="tail">Joyfully invite you to celebrate their Walima</p>
    <svg class="dvd rv"><use href="#dv"/></svg>
   </div>
@@ -275,9 +275,9 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
  .cal .wd{height:22px;font:600 9px/1 var(--fb);letter-spacing:.12em;color:var(--gold-d)}
  :root[lang=ur] .cal span{font:400 12.5px/1 var(--fu)}
  :root[lang=ur] .cal .wd{font:400 9px/2 var(--fu);letter-spacing:0}
- .cal .d25 i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;color:var(--gold-d);box-shadow:0 0 0 1px rgba(201,163,92,.7);animation:pulse 2s ease-in-out infinite}
+ .cal .dsel i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;color:var(--gold-d);box-shadow:0 0 0 1px rgba(201,163,92,.7);animation:pulse 2s ease-in-out infinite}
  @keyframes pulse{50%{box-shadow:0 0 0 4px rgba(201,163,92,.25)}}
- .cal .d25.hit i{background:radial-gradient(circle at 40% 35%,#9a3149,#5a1424);color:var(--gold-l);font-weight:600;box-shadow:0 0 0 2px #fbf6ec,0 0 0 3px var(--gold),0 0 14px 4px rgba(201,163,92,.45);animation:pop .8s cubic-bezier(.3,1.6,.5,1) 1s both}
+ .cal .dsel.hit i{background:radial-gradient(circle at 40% 35%,#9a3149,#5a1424);color:var(--gold-l);font-weight:600;box-shadow:0 0 0 2px #fbf6ec,0 0 0 3px var(--gold),0 0 14px 4px rgba(201,163,92,.45);animation:pop .8s cubic-bezier(.3,1.6,.5,1) 1s both}
  @keyframes pop{from{transform:scale(.2)}}
  .shelp{margin:12px auto 0;max-width:26ch;font:italic 500 16px/1.35 var(--fd);color:var(--ink)}
  :root[lang=ur] .shelp{margin-top:8px;font:400 12.5px/2.1 var(--fu)}
@@ -326,10 +326,10 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
   <div class="cnt u0" id="p2c">
    <svg class="dvd rv"><use href="#dv"/></svg>
    <p class="lab rv" data-t="sdLab">Save the date</p>
-   <div class="clp calw"><div><p class="scrip" data-t="sdMonth">December 2026</p><div class="cal" id="cal" aria-label="December 2026"></div></div></div>
+   <div class="clp calw"><div><p class="scrip" data-t="sdMonth">February 2027</p><div class="cal" id="cal" aria-label="February 2027"></div></div></div>
    <div class="clp helpw"><div><p class="shelp rv" data-t="scratchHelp">Scratch the gold foil to reveal the date</p></div></div>
    <div class="scr rv" id="scr" tabindex="0" role="button" aria-label="Reveal the date">
-    <div class="under" aria-live="polite"><p class="dday" data-t="day">Friday</p><p class="ddate" data-t="dfull">25 December 2026</p><p class="dtime" data-t="time1">Arrival: 6:30 PM</p><p class="dtime d2" data-t="time2">Dinner: 8:00 PM</p></div>
+    <div class="under" aria-live="polite"><p class="dday" data-t="day">Monday – Wednesday</p><p class="ddate" data-t="dfull">29 – 31 February 2027</p><p class="dtime" data-t="time1">Arrival: 6:30 PM</p><p class="dtime d2" data-t="time2">Dinner: 8:00 PM</p></div>
     <canvas id="foil"></canvas>
     <div class="shine"></div>
     <div class="sprompt"><span data-t="scratch">Scratch here</span></div>
@@ -353,8 +353,8 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
  .revealedAll .cdn{display:none}
  #s3 .eh{margin:22px auto 0;max-width:none;font:italic 500 21px/1.3 var(--fd);color:var(--wine)}
  :root[lang=ur] #s3 .eh{margin-top:12px;font:600 15px/2.1 var(--fu)}
- .cmono{display:flex;align-items:center;justify-content:center;gap:2px;width:76px;height:76px;margin:22px auto 0;border-radius:50%;border:1px solid var(--gold);font:500 26px/1 var(--fd);color:var(--wine);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(201,163,92,.45)}
- .cmono i{font-size:18px;color:var(--gold-d)}
+ .cmono{display:flex;align-items:center;justify-content:center;gap:2px;width:76px;height:76px;margin:22px auto 0;border-radius:50%;border:1px solid var(--gold);font:500 17px/1 var(--fd);color:var(--wine);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(201,163,92,.45)}
+ .cmono i{font-size:13px;color:var(--gold-d)}
  :root[lang=ur] .cmono{font:700 18px/2 var(--fu)}
  :root[lang=ur] .cmono i{font-size:13px;padding:0 4px}
  </style>
@@ -366,11 +366,38 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
    <div class="cdw rv" id="cdw"></div>
    <p class="cdn rv" data-t="cdLock">Reveal the date on the previous page to start the countdown</p>
    <h2 class="eh rv" data-t="eH">We can’t wait to celebrate with you</h2>
-   <div class="cmono rv"><span data-t="m1">A</span><i data-t="m2">&amp;</i><span data-t="m3">U</span></div>
+   <div class="cmono rv"><span data-t="m1">W</span><i data-t="m2">&amp;</i><span data-t="m3">TBD</span></div>
   </div>
  </section>
 
- <!-- page 4 · venue -->
+ <!-- celebrations · mehndi, barat, walima (dates stay hidden until the foil is scratched) -->
+ <style>
+ .ev{padding:14px 0}
+ .ev+.ev{border-top:1px solid rgba(201,163,92,.5)}
+ .evs{width:min(100%,240px);margin:8px auto 0}
+ .evn{margin:0;font:italic 500 30px/1.15 var(--fd);color:var(--wine)}
+ .evd{margin:5px 0 0;font:600 17px/1.3 var(--fd);color:var(--ink)}
+ .evt{margin:4px 0 0;font:500 10.5px/1.5 var(--fb);letter-spacing:.12em;color:var(--ink2)}
+ :root:not(.revealedAll) .evd{visibility:hidden}
+ :root[lang=ur] .ev{padding:6px 0}
+ :root[lang=ur] .evn{font:700 21px/2 var(--fu)}
+ :root[lang=ur] .evd{margin:0;font:400 14px/2 var(--fu)}
+ :root[lang=ur] .evt{margin:0;font:400 12px/2 var(--fu);letter-spacing:0}
+ </style>
+ <section class="sheet paper" id="s-events">
+  <div class="frame"></div>
+  <div class="cnt u0">
+   <svg class="dvd rv"><use href="#dv"/></svg>
+   <p class="lab rv" data-t="evLab">The celebrations</p>
+   <div class="evs">
+   <div class="ev rv"><h2 class="evn" data-t="ev1">Mehndi</h2><p class="evd" data-t="evd1">Monday, 29 February</p><p class="evt" data-t="evt1">Mehndi: 6:30 PM</p></div>
+   <div class="ev rv"><h2 class="evn" data-t="ev2">Barat</h2><p class="evd" data-t="evd2">Tuesday, 30 February</p><p class="evt" data-t="evt2">Departure: 6:30 PM</p></div>
+   <div class="ev rv"><h2 class="evn" data-t="ev3">Walima</h2><p class="evd" data-t="evd3">Wednesday, 31 February</p><p class="evt" data-t="time1">Arrival: 6:30 PM</p></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- venues · mehndi, barat, walima -->
  <style>
  .photo{position:relative;width:min(100%,280px);margin:16px auto 0;padding:9px 9px 11px;background:#fffdf8;box-shadow:0 0 0 1px rgba(201,163,92,.45),0 14px 28px rgba(60,20,20,.22);transform:rotate(-1.6deg);display:block;text-decoration:none}
  .photo img{display:block;width:100%;height:auto;aspect-ratio:340/220;object-fit:cover;object-position:50% 48%;background:#140609}
@@ -379,19 +406,63 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
  @keyframes draw{0%{stroke-dashoffset:100}60%,100%{stroke-dashoffset:0}}
  .pin{animation:bob 1.6s ease-in-out infinite}
  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
- .vbtn{margin-top:20px}
+ .vmap{display:block;width:100%;height:auto;aspect-ratio:340/220}
+ .vdate{margin:4px 0 0;font:italic 500 16px/1.4 var(--fd);color:var(--ink2)}
+ :root[lang=ur] .vdate{margin:0;font:400 13px/2 var(--fu)}
+ .scrip,.vaddr{text-wrap:balance}
+ .vaddr{max-width:260px;margin-inline:auto!important}
+ .vtimes{margin-top:14px}
+ .vtimes p{margin:0;font:500 10.5px/1.5 var(--fb);letter-spacing:.12em;color:var(--ink2)}
+ .vtimes .n{font-size:1.25em;font-weight:600;line-height:1}
+ :root[lang=ur] .vtimes{margin-top:10px}
+ :root[lang=ur] .vtimes p{font:400 11.5px/1.9 var(--fu);letter-spacing:0}
+ .vbtn{margin-top:14px}
  .vaddr{margin:12px 0 0;font:600 10px/1.6 var(--fb);letter-spacing:.26em;text-transform:uppercase;color:var(--ink2)}
  :root[lang=ur] .vaddr{margin-top:6px;font:400 13px/2 var(--fu)}
  </style>
+ <section class="sheet paper" id="s-mv">
+  <div class="frame"></div>
+  <div class="cnt u0">
+   <svg class="dvd rv"><use href="#dv"/></svg>
+   <p class="lab rv" data-t="mvLab">The Mehndi venue</p>
+   <p class="scrip rv" data-t="mvName">Block C Park</p>
+   <p class="vdate evd rv" data-t="evd1">Monday, 29 February</p>
+   <a class="photo rv" id="mvMap" target="_blank" rel="noopener" aria-label="Open Block C Park in Google Maps">
+    <svg class="vmap" viewBox="0 0 340 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="220" fill="#efe6d3"/><g fill="none" stroke="#dccfae" stroke-width="10"><path d="M92-5L128 225M239-5L216 225"/><path d="M-5 61C80 66 170 44 345 50M-5 159C90 150 220 138 345 120"/></g><path d="M-5 61C80 66 170 44 345 50M-5 159C90 150 220 138 345 120" fill="none" stroke="#fffdf6" stroke-width="1.6" stroke-dasharray="6 5"/><g class="pin"><path d="M226 91s18-17 18-31a18 18 0 0 0-36 0c0 14 18 31 18 31z" fill="#5a1424"/><circle cx="226" cy="60" r="7" fill="#e8d29a"/></g><use href="#leaf" x="263" y="177" width="18" height="13" transform="rotate(28 272 183)"/><use href="#rose" x="276" y="150" width="34" height="34"/></svg>
+   </a>
+   <div class="vtimes rv"><p data-t="evt1">Mehndi: 6:30 PM</p><p data-t="time2">Dinner: 8:00 PM</p></div>
+   <div class="vbtn rv"><a class="obtn" id="mvDir" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-t="dir">Get directions</span></a></div>
+   <p class="vaddr rv" data-t="mvAddr">T &amp; T Aabpara Housing Society, Lahore</p>
+  </div>
+ </section>
+
+ <section class="sheet paper" id="s-bv">
+  <div class="frame"></div>
+  <div class="cnt u0">
+   <svg class="dvd rv"><use href="#dv"/></svg>
+   <p class="lab rv" data-t="bvLab">The Barat venue</p>
+   <p class="scrip rv" data-t="bvName">Grand Orchid Farm House</p>
+   <p class="vdate evd rv" data-t="evd2">Tuesday, 30 February</p>
+   <a class="photo rv" id="bvMap" target="_blank" rel="noopener" aria-label="Open Grand Orchid Farm House in Google Maps">
+    <img src="invitation-card-barat.jpg" alt="Grand Orchid Farm House, lit at night" width="414" height="266" decoding="async">
+   </a>
+   <div class="vtimes rv"><p data-t="evt2">Departure: 6:30 PM</p><p data-t="time2">Dinner: 8:00 PM</p></div>
+   <div class="vbtn rv"><a class="obtn" id="bvDir" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-t="dir">Get directions</span></a></div>
+   <p class="vaddr rv" data-t="bvAddr">Raiwind Rd, Dubai Town, Lahore</p>
+  </div>
+ </section>
+
  <section class="sheet paper" id="s4">
   <div class="frame"></div>
   <div class="cnt u0">
    <svg class="dvd rv"><use href="#dv"/></svg>
-   <p class="lab rv" data-t="vLab">The venue</p>
+   <p class="lab rv" data-t="vLab">The Walima venue</p>
    <p class="scrip rv" data-t="vName">Couples Marquee</p>
+   <p class="vdate evd rv" data-t="evd3">Wednesday, 31 February</p>
    <a class="photo rv" id="mapa" target="_blank" rel="noopener" aria-label="Open Couples Marquee in Google Maps">
     <img src="invitation-card-venue.jpg" alt="Couples Marquee entrance, lit at night" width="900" height="582" decoding="async">
    </a>
+   <div class="vtimes rv"><p data-t="time1">Arrival: 6:30 PM</p><p data-t="time2">Dinner: 8:00 PM</p></div>
    <div class="vbtn rv"><a class="obtn" id="dir" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-t="dir">Get directions</span></a></div>
    <p class="vaddr rv" data-t="addr">Johar Town, Lahore</p>
   </div>
@@ -408,8 +479,8 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
  :root[lang=ur] .ef2{margin:6px 0 0;font:400 12.5px/2 var(--fu)}
  .fam{margin:2px 0 0;font:600 17px/1.4 var(--fd);color:var(--ink)}
  :root[lang=ur] .fam{margin:0;font:400 14px/2.1 var(--fu)}
- .mono{display:flex;align-items:center;justify-content:center;gap:2px;width:76px;height:76px;margin:20px auto 0;border-radius:50%;border:1px solid var(--gold);font:500 23px/1 var(--fd);color:var(--wine);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(201,163,92,.45)}
- .mono i{font-size:16px;color:var(--gold-d)}
+ .mono{display:flex;align-items:center;justify-content:center;gap:2px;width:76px;height:76px;margin:20px auto 0;border-radius:50%;border:1px solid var(--gold);font:500 17px/1 var(--fd);color:var(--wine);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px rgba(201,163,92,.45)}
+ .mono i{font-size:13px;color:var(--gold-d)}
  :root[lang=ur] .mono{font:700 17px/2 var(--fu)}
  :root[lang=ur] .mono i{font-size:12px;padding:0 4px}
  .dua{margin:10px 0 0;font:italic 500 15px/1.4 var(--fd);color:var(--gold-d)}
@@ -420,8 +491,8 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
   <div class="cnt u0">
    <svg class="dvd rv"><use href="#dv"/></svg>
    <p class="lab rv" data-t="eF">From the family of</p>
-   <p class="fam rv" data-t="fam1">Mr. &amp; Mrs. Zulfiqar Ahmad Bajwa</p>
-   <div class="mono rv"><span data-t="m1">A</span><i data-t="m2">&amp;</i><span data-t="m3">U</span></div>
+   <p class="fam rv" data-t="fam1">Mr. &amp; Mrs. Muhammad Tariq</p>
+   <div class="mono rv"><span data-t="m1">W</span><i data-t="m2">&amp;</i><span data-t="m3">TBD</span></div>
    <p class="wish rv" data-t="wish">With love and gratitude, we look forward to sharing this blessed evening with you.</p>
    <p class="dua rv" data-t="dua">May Allah bless this union</p>
   </div>
@@ -431,7 +502,7 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
     <div class="xbk"><div class="lin"></div><div class="flap tex in" style="transform:perspective(1000px) rotateX(178deg)"></div></div>
     <div class="xfr"><div class="pocket tex"></div><svg class="plines" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100L50 58L100 100" fill="none" stroke="#e6c983" stroke-opacity=".55" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M0 0L50 34L100 0" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
      <svg class="sprig" viewBox="0 0 80 60"><path d="M8 52C26 44 40 34 70 10" stroke="#94702f" stroke-width="1.6" fill="none"/><use href="#leaf" x="20" y="38" width="16" height="12" transform="rotate(-60 28 44)"/><use href="#leaf" x="40" y="30" width="16" height="12" transform="rotate(20 48 36)"/><use href="#leaf" x="54" y="12" width="14" height="10" transform="rotate(-70 61 17)"/><use href="#rose" x="22" y="22" width="26" height="26"/><use href="#rose" x="46" y="6" width="20" height="20"/><circle cx="70" cy="9" r="3" fill="#8f2c42"/></svg>
-     <button class="seal xs" id="xseal" type="button" aria-label="Close the invitation"><i class="ssh"></i><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#sealS"/><g class="smono" text-anchor="middle" dominant-baseline="central"><text x="59.4" y="59.4" fill="#7a5e38" fill-opacity=".55" data-t="seal">A&amp;U</text><text x="60.7" y="60.7" fill="#fffdf6" fill-opacity=".9" data-t="seal">A&amp;U</text><text x="60" y="60" fill="#d9c6a0" data-t="seal">A&amp;U</text></g></svg></button>
+     <button class="seal xs" id="xseal" type="button" aria-label="Close the invitation"><i class="ssh"></i><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#sealS"/><g class="smono" text-anchor="middle" dominant-baseline="central"><text x="59.4" y="59.4" fill="#7a5e38" fill-opacity=".55" data-t="seal">W&amp;TBD</text><text x="60.7" y="60.7" fill="#fffdf6" fill-opacity=".9" data-t="seal">W&amp;TBD</text><text x="60" y="60" fill="#d9c6a0" data-t="seal">W&amp;TBD</text></g></svg></button>
     </div>
    </div>
   </div>
@@ -453,28 +524,37 @@ main{position:relative;z-index:2;padding:var(--MT) 0 var(--BP);opacity:0;pointer
 {
 const MAP='https://maps.app.goo.gl/xit8t4WU55Ddrp6P9';
 const VENUE='Couples Marquee';
-const TARGET=new Date('2026-12-25T18:30:00+05:00').getTime();
+/* the Walima is on 31 February 2027, which does not exist, so the countdown uses the day it rolls over to: 3 March */
+const TARGET=new Date('2027-03-03T18:30:00+05:00').getTime();
 const VOL=.32,START=46,MUSIC='invitation-card-music.mp3';
 const T={
- en:{m1:'A',m2:'&',m3:'U',seal:'A&U',toDear:'To our dearest',famFr:'Family & Friends',tapTurn:'Tap the envelope to turn it over',tapSeal:'Tap the seal to open',openQ:'Open without music',
+ en:{m1:'W',m2:'&',m3:'TBD',seal:'W&TBD',toDear:'To our dearest',famFr:'Family & Friends',tapTurn:'Tap the envelope to turn it over',tapSeal:'Tap the seal to open',openQ:'Open without music',
   turnLbl:'Turn the envelope over',openLbl:'Open the invitation',closeLbl:'Close the invitation',hint:'Scroll to unfold',sealed:'Sealed with love',press:'Tap the seal to close',rot:'Please turn your phone upright to open the invitation',
-  p1k:'Together with their families',lead:'',groom:'Muhammad Aqib Bajwa',gPar:'Son of Mr. & Mrs. Zulfiqar Ahmad Bajwa',amp:'and',bride:'Urooj Fatima',bPar:'Daughter of Mr. & Mrs. Muhammad Munir',
+  p1k:'Together with their families',lead:'',groom:'Muhammad Waqas',gPar:'Son of Mr. & Mrs. Muhammad Tariq',amp:'and',bride:'TBD',bPar:'Daughter of Mr. & Mrs. TBD',
   tail:'Joyfully invite you to celebrate their Walima',
-  sdLab:'Save the date',sdMonth:'December 2026',wd:['M','T','W','T','F','S','S'],scratch:'Scratch here',scratchHelp:'Scratch the gold foil to reveal the date',
-  day:'Friday',dfull:'25 December 2026',time1:'Arrival: 6:30 PM',time2:'Dinner: 8:00 PM',cal:'Add to calendar',needDate:'Please reveal the date first',reveal:'Scratch to reveal the date, or press Enter',
+  sdLab:'Save the date',sdMonth:'February 2027',wd:['M','T','W','T','F','S','S'],scratch:'Scratch here',scratchHelp:'Scratch the gold foil to reveal the date',
+  day:'Monday – Wednesday',dfull:'29 – 31 February 2027',time1:'Arrival: 6:30 PM',time2:'Dinner: 8:00 PM',cal:'Add to calendar',needDate:'Please reveal the date first',reveal:'Scratch to reveal the date, or press Enter',
+  evLab:'The celebrations',ev1:'Mehndi',evd1:'Monday, 29 February',ev2:'Barat',evd2:'Tuesday, 30 February',ev3:'Walima',evd3:'Wednesday, 31 February',
   cdLab:'Counting down to the Walima',cdU:['days','hours','minutes','seconds'],cdLock:'Reveal the date on the previous page to start the countdown',cdDone:'Today we celebrate',
-  vLab:'The venue',vName:'Couples Marquee',addr:'Johar Town, Lahore',dir:'Get directions',copy:'Copy address',copied:'Address copied',copyFail:'Could not copy the address',
-  eLab:'With love',eH:'We can’t wait to celebrate with you',wish:'With love and gratitude, we look forward to sharing this blessed evening with you.',eF:'From the family of',fam1:'Mr. & Mrs. Zulfiqar Ahmad Bajwa',fam2:'Mr. & Mrs. Muhammad Munir',dua:'May Allah bless this union',
+  evt1:'Mehndi: 6:30 PM',evt2:'Departure: 6:30 PM',
+  mvLab:'The Mehndi venue',mvName:'Block C Park',mvAddr:'T & T Aabpara Housing Society, Lahore',
+  bvLab:'The Barat venue',bvName:'Grand Orchid Farm House',bvAddr:'Raiwind Rd, Dubai Town, Lahore',
+  vLab:'The Walima venue',vName:'Couples Marquee',addr:'Johar Town, Lahore',dir:'Get directions',copy:'Copy address',copied:'Address copied',copyFail:'Could not copy the address',
+  eLab:'With love',eH:'We can’t wait to celebrate with you',wish:'With love and gratitude, we look forward to sharing this blessed evening with you.',eF:'From the family of',fam1:'Mr. & Mrs. Muhammad Tariq',fam2:'Mr. & Mrs. Muhammad Munir',dua:'May Allah bless this union',
   play:'Play music',pause:'Pause music'},
- ur:{m1:'ع',m2:'و',m3:'ع',seal:'ع و ع',toDear:'ہمارے عزیز',famFr:'اہلِ خانہ و احباب',tapTurn:'لفافہ پلٹنے کے لیے ٹیپ کریں',tapSeal:'کھولنے کے لیے مہر پر ٹیپ کریں',openQ:'موسیقی کے بغیر کھولیں',
+ ur:{m1:'و',m2:'و',m3:'ع',seal:'و و ع',toDear:'ہمارے عزیز',famFr:'اہلِ خانہ و احباب',tapTurn:'لفافہ پلٹنے کے لیے ٹیپ کریں',tapSeal:'کھولنے کے لیے مہر پر ٹیپ کریں',openQ:'موسیقی کے بغیر کھولیں',
   turnLbl:'لفافہ پلٹیں',openLbl:'دعوت نامہ کھولیں',closeLbl:'دعوت نامہ بند کریں',hint:'کھولنے کے لیے نیچے سکرول کریں',sealed:'محبت کے ساتھ مہر بند',press:'بند کرنے کے لیے مہر پر ٹیپ کریں',rot:'دعوت نامہ دیکھنے کے لیے فون سیدھا کریں',
-  p1k:'بفضلِ تعالیٰ',lead:'بسلسلۂ شادی خانہ آبادی',groom:'محمد عاقب باجوہ',gPar:'خلفِ ارشد جناب و بیگم ذوالفقار احمد باجوہ',amp:'ہمراہ',bride:'عروج فاطمہ',bPar:'دخترِ نیک اختر جناب و بیگم محمد منیر',
+  p1k:'بفضلِ تعالیٰ',lead:'بسلسلۂ شادی خانہ آبادی',groom:'محمد وقاص',gPar:'خلفِ ارشد جناب و بیگم محمد طارق',amp:'ہمراہ',bride:'عروج فاطمہ',bPar:'دخترِ نیک اختر جناب و بیگم محمد منیر',
   tail:'کی دعوتِ ولیمہ میں آپ کی شرکت ہمارے لیے باعثِ عزت و مسرت ہوگی۔',
-  sdLab:'تاریخ یاد رکھیں',sdMonth:'دسمبر ۲۰۲۶',wd:['پیر','منگل','بدھ','جمعرات','جمعہ','ہفتہ','اتوار'],scratch:'یہاں کھرچیں',scratchHelp:'تاریخ جاننے کے لیے سنہری پرت کھرچیں',
-  day:'بروز جمعہ',dfull:'۲۵ دسمبر ۲۰۲۶',time1:'آمد: شام ۶:۳۰ بجے',time2:'کھانا: رات ۸:۰۰ بجے',cal:'کیلنڈر میں شامل کریں',needDate:'پہلے تاریخ ظاہر کریں',reveal:'تاریخ دیکھنے کے لیے کھرچیں یا انٹر دبائیں',
+  sdLab:'تاریخ یاد رکھیں',sdMonth:'فروری ۲۰۲۷',wd:['پیر','منگل','بدھ','جمعرات','جمعہ','ہفتہ','اتوار'],scratch:'یہاں کھرچیں',scratchHelp:'تاریخ جاننے کے لیے سنہری پرت کھرچیں',
+  day:'پیر تا بدھ',dfull:'۲۹ تا ۳۱ فروری ۲۰۲۷',time1:'آمد: شام ۶:۳۰ بجے',time2:'کھانا: رات ۸:۰۰ بجے',cal:'کیلنڈر میں شامل کریں',needDate:'پہلے تاریخ ظاہر کریں',reveal:'تاریخ دیکھنے کے لیے کھرچیں یا انٹر دبائیں',
+  evLab:'تقریبات',ev1:'مہندی',evd1:'پیر، ۲۹ فروری',ev2:'بارات',evd2:'منگل، ۳۰ فروری',ev3:'ولیمہ',evd3:'بدھ، ۳۱ فروری',
   cdLab:'ولیمہ میں باقی وقت',cdU:['دن','گھنٹے','منٹ','سیکنڈ'],cdLock:'الٹی گنتی شروع کرنے کے لیے پچھلے صفحے پر تاریخ ظاہر کریں',cdDone:'آج خوشی کا دن ہے',
-  vLab:'مقام',vName:'کپلز مارکی',addr:'جوہر ٹاؤن، لاہور',dir:'راستہ دیکھیں',copy:'پتہ کاپی کریں',copied:'پتہ کاپی ہو گیا',copyFail:'پتہ کاپی نہیں ہو سکا',
-  eLab:'منجانب',eH:'آپ کے ساتھ خوشیاں منانے کے منتظر',wish:'محبتوں اور دعاؤں کے ساتھ، ہم اس بابرکت شام کو آپ کے ساتھ منانے کے منتظر ہیں۔',eF:'منجانب',fam1:'جناب و بیگم ذوالفقار احمد باجوہ',fam2:'جناب و بیگم محمد منیر',dua:'اللہ تعالیٰ اس رشتے کو بابرکت فرمائے',
+  evt1:'مہندی: شام ۶:۳۰ بجے',evt2:'روانگی: شام ۶:۳۰ بجے',
+  mvLab:'مہندی کا مقام',mvName:'بلاک سی پارک',mvAddr:'ٹی اینڈ ٹی آبپارہ ہاؤسنگ سوسائٹی، لاہور',
+  bvLab:'بارات کا مقام',bvName:'گرینڈ آرکڈ فارم ہاؤس',bvAddr:'رائیونڈ روڈ، دبئی ٹاؤن، لاہور',
+  vLab:'ولیمہ کا مقام',vName:'کپلز مارکی',addr:'جوہر ٹاؤن، لاہور',dir:'راستہ دیکھیں',copy:'پتہ کاپی کریں',copied:'پتہ کاپی ہو گیا',copyFail:'پتہ کاپی نہیں ہو سکا',
+  eLab:'منجانب',eH:'آپ کے ساتھ خوشیاں منانے کے منتظر',wish:'محبتوں اور دعاؤں کے ساتھ، ہم اس بابرکت شام کو آپ کے ساتھ منانے کے منتظر ہیں۔',eF:'منجانب',fam1:'جناب و بیگم محمد طارق',fam2:'جناب و بیگم محمد منیر',dua:'اللہ تعالیٰ اس رشتے کو بابرکت فرمائے',
   play:'موسیقی چلائیں',pause:'موسیقی روکیں'}
 };
 
@@ -650,8 +730,8 @@ let lastY=0;addEventListener('scroll',()=>{const y=scrollY,d=y-lastY;if(Math.abs
 
 /* ---------- calendar, scratch, countdown ---------- */
 const UD='۰۱۲۳۴۵۶۷۸۹',dg=v=>lang==='ur'?String(v).replace(/\d/g,d=>UD[d]):String(v),pad=n=>String(n).padStart(2,'0');
-function buildCal(){const t=T[lang];let h=t.wd.map(d=>`<span class="wd">${d}</span>`).join('')+'<span></span>';
- for(let d=1;d<=31;d++)h+=d===25?`<span class="d25${revealed?' hit':''}"><i>${revealed?dg(25):'✦'}</i></span>`:`<span>${dg(d)}</span>`;$('#cal').innerHTML=h}
+function buildCal(){const t=T[lang];let h=t.wd.map(d=>`<span class="wd">${d}</span>`).join('');
+ for(let d=1;d<=31;d++)h+=d>=29?`<span class="dsel${revealed?' hit':''}"><i>${revealed?dg(d):'✦'}</i></span>`:`<span>${dg(d)}</span>`;$('#cal').innerHTML=h}
 /* wraps each run of digits (6:30, 2026) so it shows in the number font; Urdu digits stay in Nastaliq */
 function numify(root){if(lang==='ur')return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),list=[];let n;while(n=w.nextNode()){const p=n.parentElement;if(!p||p.closest('.n,b,.cal,script,style'))continue;if(/[0-9]/.test(n.nodeValue))list.push(n)}
  list.forEach(t=>{const f=document.createDocumentFragment();t.nodeValue.split(/([0-9]+(?::[0-9]+)?)/).forEach((x,i)=>{if(!x)return;if(i%2){const sp=document.createElement('span');sp.className='n';sp.textContent=x;f.appendChild(sp)}else f.appendChild(document.createTextNode(x))});t.parentNode.replaceChild(f,t)})}
@@ -682,8 +762,12 @@ function tickCD(){const t=T[lang],el=$('#cdw');if(!el)return;let v=['—','—',
  el.innerHTML=v.map((n,i)=>`<div><b>${n}</b><small>${t.cdU[i]}</small></div>`).join('')}
 setInterval(()=>{if(!document.hidden&&revealed)tickCD()},1000);
 const enc=encodeURIComponent;
-$('#cal-btn').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${enc('Walima · Aqib & Urooj')}&dates=20261225T183000/20261225T220000&ctz=Asia/Karachi&location=${enc(VENUE)}&details=${enc('Walima reception of Muhammad Aqib Bajwa & Urooj Fatima\nArrival: 6:30 PM\nDinner: 8:00 PM\nMap: '+MAP)}`;
+$('#cal-btn').href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${enc('Wedding · Waqas & TBD')}&dates=20270301T183000/20270303T220000&ctz=Asia/Karachi&location=${enc(VENUE)}&details=${enc('Wedding of Muhammad Waqas & TBD\n\nMehndi: 29 February 2027, 6:30 PM, Block C Park\nBarat: 30 February 2027, departure 6:30 PM, Grand Orchid Farm House\nWalima: 31 February 2027, arrival 6:30 PM, Couples Marquee\nDinner: 8:00 PM\nWalima map: '+MAP)}`;
 $('#dir').href=MAP;$('#mapa').href=MAP;
+/* no pinned links for these two, so they open a Google Maps search */
+const gmap=q=>'https://www.google.com/maps/search/?api=1&query='+enc(q);
+$('#mvDir').href=$('#mvMap').href=gmap('Block C Park, T & T Aabpara Housing Society, Lahore');
+$('#bvDir').href=$('#bvMap').href=gmap('Grand Orchid Farm House, Raiwind Rd, Dubai Town, Lahore');
 let tt=0;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
 
 
@@ -702,7 +786,8 @@ function step(t){const dt=Math.min(3,(t-lt0)/16.67);lt0=t;px.setTransform(1,0,0,
 
 /* ---------- music ---------- */
 /* load the song in the background so it can always start at 0:47, whatever the host supports */
-let musicSrc=null;if(!/^data:/.test(MUSIC)){fetch(MUSIC).then(r=>r.ok?r.blob():null).then(b=>{if(b&&!audio)musicSrc=URL.createObjectURL(b)}).catch(()=>{})}else musicSrc=MUSIC;
+/* opened straight from disk, fetch is blocked, so the audio element loads the file itself */
+let musicSrc=null;if(location.protocol==='file:'){}else if(!/^data:/.test(MUSIC)){fetch(MUSIC).then(r=>r.ok?r.blob():null).then(b=>{if(b&&!audio)musicSrc=URL.createObjectURL(b)}).catch(()=>{})}else musicSrc=MUSIC;
 const mus=$('#mus');let audio=null,playing=false,was=false,fadeId=0;
 function setMus(){mus.classList.toggle('on',playing);mus.setAttribute('aria-label',playing?T[lang].pause:T[lang].play)}
 /* plain media element (no Web Audio): plays through the iPhone silent switch and behaves the same in Safari, Chrome, Samsung, Mi and in-app browsers.
